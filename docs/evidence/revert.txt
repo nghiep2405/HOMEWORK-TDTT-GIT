@@ -1,0 +1,40 @@
+commit 2c6a1cbaaddb995501f1f160b781233159b45f05
+Author: Nguyen Trong Truc <nguyentrongtruc22@gmail.com>
+Date:   Sun Nov 29 18:04:28 2026 +0700
+
+    chore(nav): Introduce broken practice navigation link for revert demo
+
+diff --git a/index.html b/index.html
+index 1599eba..b3a0cd6 100644
+--- a/index.html
++++ b/index.html
+@@ -17,7 +17,7 @@
+           <li><a href="index.html" aria-current="page">Trang chủ</a></li>
+           <li><a href="roadmap.html">Lộ trình học</a></li>
+           <li><a href="python.html">Python cơ bản</a></li>
+-          <li><a href="practice.html">Thực hành</a></li>
++          <li><a href="practice-broken.html">Thực hành</a></li>
+           <li><a href="resources.html">Tài nguyên</a></li>
+           <li><a href="about.html">Về nhóm</a></li>
+         </ul>
+commit fbc3eb2ad2d956942c9222d44434822488414c1a
+Author: Le Dang Nhut Anh <EMAIL_REDACTED>
+Date:   Sun Nov 29 18:17:25 2026 +0700
+
+    Revert "chore(nav): Introduce broken practice navigation link for revert demo"
+    
+    This reverts commit 2c6a1cbaaddb995501f1f160b781233159b45f05.
+
+diff --git a/index.html b/index.html
+index b3a0cd6..1599eba 100644
+--- a/index.html
++++ b/index.html
+@@ -17,7 +17,7 @@
+           <li><a href="index.html" aria-current="page">Trang chủ</a></li>
+           <li><a href="roadmap.html">Lộ trình học</a></li>
+           <li><a href="python.html">Python cơ bản</a></li>
+-          <li><a href="practice-broken.html">Thực hành</a></li>
++          <li><a href="practice.html">Thực hành</a></li>
+           <li><a href="resources.html">Tài nguyên</a></li>
+           <li><a href="about.html">Về nhóm</a></li>
+         </ul>
