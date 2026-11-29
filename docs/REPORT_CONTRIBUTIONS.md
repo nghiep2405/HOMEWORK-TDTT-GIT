@@ -1,7 +1,7 @@
-# Nội dung đóng góp đã chuyển vào báo cáo chung
+# Đóng góp báo cáo và phát hành
 
-Nhiệm vụ và kết quả từng thành viên nằm tại mục **2.2–2.6** của [REPORT.md](REPORT.md). Cách điền tên, commit, bổ sung minh chứng và chốt release nằm tại mục **3.7**.
+Nhiệm vụ và tên của 5 thành viên đã được điền tại mục 2.2–2.6 của [REPORT.md](REPORT.md). Phần xác nhận đã có của Nhựt Anh và Thiên Vũ được giữ nguyên.
 
-Theo thống nhất của nhóm, các thành viên xác nhận báo cáo trực tiếp trên `main`, tuần tự và bằng tài khoản/identity của mình; không tạo nhánh hoặc PR báo cáo cá nhân.
+Mục 3.7 ghi commit REPORT thật của Nghiệp, Trực, Nhựt Anh và Vũ; Trọng chưa có commit riêng trong snapshot hiện tại. Tên trong báo cáo và tác giả commit được phân biệt rõ.
 
-Nguyễn An Nghiệp đã được điền ở mục 2.2. Bốn ô tên còn lại để trống để từng người tự đọc, đối chiếu, điền tên và commit.
+Các lượt bổ sung báo cáo cá nhân thực hiện tuần tự trên `main`.

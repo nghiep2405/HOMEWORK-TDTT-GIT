@@ -1,8 +1,8 @@
 {
-  "checked_at_utc": "2026-11-29T12:58:54.335690+00:00",
-  "source_sha": "19b2fc0e54b8f776eb21be6f8c857a673e0bff93",
+  "checked_at_utc": "2026-11-29T14:28:41.591039+00:00",
+  "source_sha": "2f962a28cb8404f9c019d93a9bbdd00a545f1fe3",
   "site": "https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/",
-  "workflow_run": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46264259909",
+  "workflow_run": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46272108565",
   "scope": "HTTP retrieval and static inspection of published files; no simulated browser interaction or visual QA claim.",
   "resources": [
     {
@@ -10,7 +10,7 @@
       "url": "https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/index.html",
       "status": 200,
       "content_type": "text/html; charset=utf-8",
-      "checked_at_utc": "2026-11-29T12:54:33.8630767+00:00",
+      "checked_at_utc": "2026-11-29T14:25:03.3135447+00:00",
       "normalized_sha256": "9e7fd2eba94fb9e7fbe27c9285b8115165e600170edf48c866323b6393103aa6",
       "matches_local_source": true
     },
@@ -19,7 +19,7 @@
       "url": "https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/roadmap.html",
       "status": 200,
       "content_type": "text/html; charset=utf-8",
-      "checked_at_utc": "2026-11-29T12:54:33.8630614+00:00",
+      "checked_at_utc": "2026-11-29T14:25:03.3135359+00:00",
       "normalized_sha256": "88c77bc7e653111723c30d90d8c0841a89f785241f71d74810815f129f30761b",
       "matches_local_source": true
     },
@@ -28,7 +28,7 @@
       "url": "https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/python.html",
       "status": 200,
       "content_type": "text/html; charset=utf-8",
-      "checked_at_utc": "2026-11-29T12:54:33.8630167+00:00",
+      "checked_at_utc": "2026-11-29T14:25:03.3135191+00:00",
       "normalized_sha256": "1871ee67c84138644fb05d1b5d827aa12490b118e52529b017e07b61a70f1e36",
       "matches_local_source": true
     },
@@ -37,7 +37,7 @@
       "url": "https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/practice.html",
       "status": 200,
       "content_type": "text/html; charset=utf-8",
-      "checked_at_utc": "2026-11-29T12:54:33.8630377+00:00",
+      "checked_at_utc": "2026-11-29T14:25:03.3135119+00:00",
       "normalized_sha256": "ee8e99132659f96a6e31c70bf6e32aaf0f677ca11ca6c31b7debb5711033583a",
       "matches_local_source": true
     },
@@ -46,7 +46,7 @@
       "url": "https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/resources.html",
       "status": 200,
       "content_type": "text/html; charset=utf-8",
-      "checked_at_utc": "2026-11-29T12:54:39.2882941+00:00",
+      "checked_at_utc": "2026-11-29T14:25:07.8354517+00:00",
       "normalized_sha256": "211f0f7e988735af99093923ef68d437541f0e5c09bbafd5446594f2cfc25b6d",
       "matches_local_source": true
     },
@@ -55,7 +55,7 @@
       "url": "https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/about.html",
       "status": 200,
       "content_type": "text/html; charset=utf-8",
-      "checked_at_utc": "2026-11-29T12:54:39.2565257+00:00",
+      "checked_at_utc": "2026-11-29T14:25:07.8570836+00:00",
       "normalized_sha256": "c26b95c3083ff0fc5ef07fb0d0eee7a3292eab00497629c11ea43c88c353e450",
       "matches_local_source": true
     },
@@ -64,7 +64,7 @@
       "url": "https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/assets/css/style.css",
       "status": 200,
       "content_type": "text/css; charset=utf-8",
-      "checked_at_utc": "2026-11-29T12:54:39.0134163+00:00",
+      "checked_at_utc": "2026-11-29T14:25:07.7896145+00:00",
       "normalized_sha256": "813d1d572b7eba5c80853e48b798fa5f12a117ed6bd6b5f370f7e2473ee41700",
       "matches_local_source": true
     }
@@ -164,5 +164,7 @@
       "actual": 55
     }
   ],
-  "external_resource_content_validated": false
+  "external_resource_content_validated": false,
+  "algorithm_results_source_sha": "19b2fc0e54b8f776eb21be6f8c857a673e0bff93",
+  "algorithm_results_reuse_reason": "Published HTML/CSS hashes are unchanged; prior executed example and sample checks remain applicable."
 }

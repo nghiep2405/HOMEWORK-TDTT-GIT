@@ -1,12 +1,16 @@
 GIT HISTORY SNAPSHOT
 Formatting: trailing whitespace omitted; commit SHAs and substantive output unchanged.
-Captured at UTC: 2026-11-29T12:55:15.814395+00:00
-HEAD at capture: 19b2fc0e54b8f776eb21be6f8c857a673e0bff93
+Captured at UTC: 2026-11-29T14:28:43.203947+00:00
+HEAD at capture: 2f962a28cb8404f9c019d93a9bbdd00a545f1fe3
 Source: read-only Git history extraction; not an individual terminal transcript.
-This snapshot predates the pending documentation commits.
+Pending P14 changes are not yet committed and are not included in the counts.
 
 $ git log --graph --oneline --decorate --all
-* 19b2fc0 (HEAD -> main, origin/main, origin/HEAD) Rename acceptance-checklist (1).md to acceptance-checklist.md
+* 2f962a2 (HEAD -> main, origin/main, origin/HEAD) chỉnh
+* 380fcfe Update confirmation section in REPORT.md
+* 0199ba5 add thêm cho báo cáo
+* 06b8f00 docs(report): Complete report content and Nghiep contribution
+* 19b2fc0 Rename acceptance-checklist (1).md to acceptance-checklist.md
 *   45fc1d4 Merge pull request #10 from nghiep2405/feature/resources-and-team
 |\
 | * 26f67f8 (origin/feature/resources-and-team) Delete docs/evidence/acceptance-checklist.md
@@ -75,14 +79,19 @@ $ git log --graph --oneline --decorate --all
 * e52fe01 Initialize project documentation and Git configuration
 
 $ git shortlog -sne --no-merges main
-    11	ldnanh2517 <ldnanh2517@clc.fitus.edu.vn>
+12	ldnanh2517 <ldnanh2517@clc.fitus.edu.vn>
+     6	Nguyễn An Nghiệp <nghiep2405@gmail.com>
      5	Nguyen Trong Truc <nguyentrongtruc22@gmail.com>
-     5	Nguyễn An Nghiệp <nghiep2405@gmail.com>
+     5	nguyenthienvu9565 <nguyenthienvu9565@gmail.com>
      4	levinhtrong2605-blue <levinhtrong2605@gmail.com>
-     4	nguyenthienvu9565 <nguyenthienvu9565@gmail.com>
      2	Le Dang Nhut Anh <ldnanh2517@clc.fitus.edu.vn>
+     1	nguyentrongtruc22-ship-it <nguyentrongtruc22@gmail.com>
 
 $ git log --no-merges --format=%h | %an | %ae | %s main
+2f962a2 | nguyenthienvu9565 | nguyenthienvu9565@gmail.com | chỉnh
+380fcfe | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Update confirmation section in REPORT.md
+0199ba5 | nguyentrongtruc22-ship-it | nguyentrongtruc22@gmail.com | add thêm cho báo cáo
+06b8f00 | Nguyễn An Nghiệp | nghiep2405@gmail.com | docs(report): Complete report content and Nghiep contribution
 19b2fc0 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Rename acceptance-checklist (1).md to acceptance-checklist.md
 26f67f8 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Delete docs/evidence/acceptance-checklist.md
 c14c627 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
@@ -116,10 +125,14 @@ f596b48 | Nguyen Trong Truc | nguyentrongtruc22@gmail.com | feat(practice-exerci
 e52fe01 | Nguyễn An Nghiệp | nghiep2405@gmail.com | Initialize project documentation and Git configuration
 
 $ git log --no-merges --format=%h | %an | %ae | %s main -- docs/REPORT.md
+2f962a2 | nguyenthienvu9565 | nguyenthienvu9565@gmail.com | chỉnh
+380fcfe | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Update confirmation section in REPORT.md
+0199ba5 | nguyentrongtruc22-ship-it | nguyentrongtruc22@gmail.com | add thêm cho báo cáo
+06b8f00 | Nguyễn An Nghiệp | nghiep2405@gmail.com | docs(report): Complete report content and Nghiep contribution
 e52fe01 | Nguyễn An Nghiệp | nghiep2405@gmail.com | Initialize project documentation and Git configuration
 
 $ git branch -r
-  origin/HEAD -> origin/main
+origin/HEAD -> origin/main
   origin/feature/learning-roadmap
   origin/feature/practice-exercises
   origin/feature/python-basics

@@ -1,7 +1,7 @@
 TASK 5 - REVERT EVIDENCE
 Formatting: trailing whitespace omitted; commit SHAs and substantive output unchanged.
 Source: read-only extraction from actual Git commits; this file does not claim a new revert execution.
-Verified main: 19b2fc0e54b8f776eb21be6f8c857a673e0bff93
+Verified main: 2f962a28cb8404f9c019d93a9bbdd00a545f1fe3
 Broken commit by Nguyen Trong Truc: 2c6a1cbaaddb995501f1f160b781233159b45f05
 Revert commit by Le Dang Nhut Anh: fbc3eb2ad2d956942c9222d44434822488414c1a
 Broken PR: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/8

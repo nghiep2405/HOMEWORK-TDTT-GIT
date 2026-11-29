@@ -1,6 +1,8 @@
 # Changelog
 
-## [Unreleased]
+## [1.0.0] - 2026-11-29
+
+**Trạng thái:** Bản chuẩn bị phát hành, chưa tạo tag `v1.0.0`.
 
 ### Added
 
@@ -20,4 +22,4 @@
 
 ### Release status
 
-Chưa tạo hoặc push tag `v1.0.0`. Khi P14 được review và chốt, chuyển nội dung phù hợp sang mục `[1.0.0]` với ngày phát hành thực tế. Output tag và cập nhật sau phát hành thuộc P15.
+Đã chuẩn bị tài liệu release và kiểm tra deployment `main`. Chưa tạo/push tag `v1.0.0`; bằng chứng tag và SHA sẽ được ghi nhận sau khi thao tác phát hành thực sự hoàn tất.

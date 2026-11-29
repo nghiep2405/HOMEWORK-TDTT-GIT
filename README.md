@@ -9,7 +9,7 @@ Cẩm nang Tư duy tính toán và Python cơ bản dành cho sinh viên mới h
 
 ## Trạng thái
 
-Đã tích hợp 6 trang, thực hiện conflict/revert và triển khai GitHub Pages thành công. Bản đã kiểm tra là `19b2fc0`; 6 trang và CSS trả HTTP 200, 62 tham chiếu nội bộ hợp lệ. Nhóm đang hoàn thiện đóng góp báo cáo và chuẩn bị release; **chưa tạo tag `v1.0.0`**.
+Đã tích hợp 6 trang, thực hiện conflict/revert và triển khai GitHub Pages thành công. Bản main đã kiểm tra là `2f962a2`; 6 trang và CSS trả HTTP 200, 62 tham chiếu nội bộ hợp lệ. Tài liệu đang được chốt cho bản phát hành; **chưa tạo tag `v1.0.0`**.
 
 ## Nội dung website
 
@@ -45,7 +45,7 @@ Mở `index.html` trong trình duyệt. Không cần cài thư viện hoặc ch�
 
 Mỗi thành viên cấu hình Git identity riêng, làm việc trên feature branch và tích hợp qua PR được review. Dùng **Create a merge commit** để giữ commit cá nhân. Ba commit phát triển của mỗi người được dùng chung cho Task 1 và Task 2.
 
-Riêng phần xác nhận báo cáo cá nhân, nhóm thống nhất chỉnh `docs/REPORT.md` và commit trực tiếp trên `main`, lần lượt từng người bằng tài khoản của mình; hướng dẫn ở mục 3.7 của báo cáo.
+Riêng phần xác nhận báo cáo cá nhân, nhóm thống nhất chỉnh `docs/REPORT.md` và commit trực tiếp trên `main`, lần lượt từng người bằng tài khoản của mình.
 
 ## Minh chứng và báo cáo
 
@@ -55,4 +55,4 @@ Riêng phần xác nhận báo cáo cá nhân, nhóm thống nhất chỉnh `doc
 - [Nhiệm vụ và phần xác nhận báo cáo của từng người](docs/REPORT.md).
 - [Changelog](CHANGELOG.md).
 
-Minh chứng được trích từ thao tác và lịch sử thật. Mỗi thành viên cần tự kiểm tra, bổ sung phần báo cáo và commit bằng identity của mình.
+Minh chứng được trích từ thao tác và lịch sử thật. Bảng tác giả báo cáo được đối chiếu theo commit; tên được điền trong bản tổng hợp không thay thế commit cá nhân.
