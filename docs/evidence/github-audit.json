@@ -1,0 +1,255 @@
+{
+  "checked_at_utc": "2026-11-29T12:53:45.8805969+00:00",
+  "source": "GitHub REST API, public read-only requests",
+  "errors": [],
+  "repository": {
+    "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT",
+    "private": false,
+    "default_branch": "main",
+    "has_pages": true
+  },
+  "pull_requests": [
+    {
+      "number": 10,
+      "title": "Add files via upload",
+      "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/10",
+      "author": "ldnanh2517",
+      "state": "closed",
+      "merged_at": "2026-11-29T11:49:35Z",
+      "merge_sha": "45fc1d460438108e90737da319bee279d9d38f8d",
+      "head": "feature/resources-and-team",
+      "base": "main",
+      "reviews": []
+    },
+    {
+      "number": 9,
+      "title": "Fix/revert navigation",
+      "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/9",
+      "author": "ldnanh2517",
+      "state": "closed",
+      "merged_at": "2026-11-29T11:25:51Z",
+      "merge_sha": "22776b2dd9739261400f1a7bb336fe8b82517540",
+      "head": "fix/revert-navigation",
+      "base": "main",
+      "reviews": []
+    },
+    {
+      "number": 8,
+      "title": "chore(nav): Introduce broken practice navigation link for revert demo",
+      "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/8",
+      "author": "nguyentrongtruc22-ship-it",
+      "state": "closed",
+      "merged_at": "2026-11-29T11:05:36Z",
+      "merge_sha": "b3c81cc2af157d786f071315bd5efd94a444290e",
+      "head": "feature/revert-demo-broken-nav",
+      "base": "main",
+      "reviews": []
+    },
+    {
+      "number": 7,
+      "title": "Update homepage heading for conflict A",
+      "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/7",
+      "author": "levinhtrong2605-blue",
+      "state": "closed",
+      "merged_at": "2026-11-29T09:48:13Z",
+      "merge_sha": "b9f717049426282fee39ca885fa90d3bcfe8519f",
+      "head": "feature/update-title-a",
+      "base": "main",
+      "reviews": []
+    },
+    {
+      "number": 6,
+      "title": "Update homepage title from branch B",
+      "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/6",
+      "author": "nguyenthienvu9565",
+      "state": "closed",
+      "merged_at": "2026-11-29T10:25:07Z",
+      "merge_sha": "ade8760c3d2ef2f3164d4668d22616f145be600b",
+      "head": "feature/update-title-b",
+      "base": "main",
+      "reviews": [
+        {
+          "reviewer": "nghiep2405",
+          "state": "APPROVED",
+          "submitted_at": "2026-11-29T09:54:14Z",
+          "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/6#pullrequestreview-6102363286",
+          "body": "Approve requirements",
+          "commit_sha": "fc22e9672113b9cb38d5693182a0c3a555c9c47b"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Feature/resources and team",
+      "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/5",
+      "author": "ldnanh2517",
+      "state": "closed",
+      "merged_at": "2026-11-29T05:28:03Z",
+      "merge_sha": "3767dd24466e646734bfaeb941e68d0ccbf6a13f",
+      "head": "feature/resources-and-team",
+      "base": "main",
+      "reviews": [
+        {
+          "reviewer": "nghiep2405",
+          "state": "APPROVED",
+          "submitted_at": "2026-11-28T23:52:40Z",
+          "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/5#pullrequestreview-6100612108",
+          "body": "Have all requirement",
+          "commit_sha": "a08fbe06140b8430be478c697a169ed0b461a6e2"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "feat(python-basics): Add variables, conditions, and loops sections to python.html",
+      "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/4",
+      "author": "nguyenthienvu9565",
+      "state": "closed",
+      "merged_at": "2026-11-29T05:28:22Z",
+      "merge_sha": "a05f957a5baa4bf1dd67cf132bfc8e551a2a9c1c",
+      "head": "feature/python-basics",
+      "base": "main",
+      "reviews": [
+        {
+          "reviewer": "nguyentrongtruc22-ship-it",
+          "state": "APPROVED",
+          "submitted_at": "2026-11-28T13:14:17Z",
+          "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/4#pullrequestreview-6097968918",
+          "body": "",
+          "commit_sha": "5415d4aa63744f53afb35c4d557fba546440b52d"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "feat(roadmap): Complete learning roadmap page - Vinh Trong",
+      "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/3",
+      "author": "levinhtrong2605-blue",
+      "state": "closed",
+      "merged_at": "2026-11-28T11:20:13Z",
+      "merge_sha": "4eba21285e16815496c4fe10c7f9838a42e74516",
+      "head": "feature/learning-roadmap",
+      "base": "main",
+      "reviews": [
+        {
+          "reviewer": "nguyenthienvu9565",
+          "state": "APPROVED",
+          "submitted_at": "2026-11-28T11:11:38Z",
+          "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/3#pullrequestreview-6097409720",
+          "body": "",
+          "commit_sha": "6c8fa87b3af891390847d191f192c9d1245625f0"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Feature/practice exercises",
+      "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/2",
+      "author": "nguyentrongtruc22-ship-it",
+      "state": "closed",
+      "merged_at": "2026-11-28T11:08:17Z",
+      "merge_sha": "8042849234d0c9de669011ded6c8d71ab862a913",
+      "head": "feature/practice-exercises",
+      "base": "main",
+      "reviews": [
+        {
+          "reviewer": "nghiep2405",
+          "state": "COMMENTED",
+          "submitted_at": "2026-11-28T10:59:17Z",
+          "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/2#pullrequestreview-6097342925",
+          "body": "Đạt require nha",
+          "commit_sha": "028608697fb41fcb7227932eb25578584d9146c8"
+        }
+      ]
+    },
+    {
+      "number": 1,
+      "title": "Feature/site foundation",
+      "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/1",
+      "author": "nghiep2405",
+      "state": "closed",
+      "merged_at": "2026-11-28T09:42:26Z",
+      "merge_sha": "72b71dea0b742669fe74bf1564deca23ff38c7d5",
+      "head": "feature/site-foundation",
+      "base": "main",
+      "reviews": [
+        {
+          "reviewer": "levinhtrong2605-blue",
+          "state": "COMMENTED",
+          "submitted_at": "2026-11-28T09:28:25Z",
+          "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/1#pullrequestreview-6096962591",
+          "body": "Em thấy oki và ổn rồi ạ",
+          "commit_sha": "14912146879e511db4dc1cb21571d6908e797755"
+        },
+        {
+          "reviewer": "levinhtrong2605-blue",
+          "state": "COMMENTED",
+          "submitted_at": "2026-11-28T09:31:02Z",
+          "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/1#pullrequestreview-6096978047",
+          "body": "Dạ ổn rồi ạ",
+          "commit_sha": "14912146879e511db4dc1cb21571d6908e797755"
+        },
+        {
+          "reviewer": "levinhtrong2605-blue",
+          "state": "APPROVED",
+          "submitted_at": "2026-11-28T09:34:06Z",
+          "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/1#pullrequestreview-6096996234",
+          "body": "",
+          "commit_sha": "14912146879e511db4dc1cb21571d6908e797755"
+        }
+      ]
+    }
+  ],
+  "workflow_runs": [
+    {
+      "id": 46264259909,
+      "name": "pages build and deployment",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "19b2fc0e54b8f776eb21be6f8c857a673e0bff93",
+      "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46264259909",
+      "created_at": "2026-11-29T12:49:24Z",
+      "updated_at": "2026-11-29T12:49:49Z"
+    }
+  ],
+  "deployments": [
+    {
+      "id": 8145289783,
+      "environment": "github-pages",
+      "sha": "19b2fc0e54b8f776eb21be6f8c857a673e0bff93",
+      "created_at": "2026-11-29T12:49:35Z",
+      "statuses": [
+        {
+          "state": "success",
+          "environment_url": "https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/",
+          "log_url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46264259909/job/141350613069",
+          "created_at": "2026-11-29T12:49:49Z"
+        },
+        {
+          "state": "in_progress",
+          "environment_url": "",
+          "log_url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46264259909/job/141350613069",
+          "created_at": "2026-11-29T12:49:40Z"
+        },
+        {
+          "state": "queued",
+          "environment_url": "",
+          "log_url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46264259909/job/141350613069",
+          "created_at": "2026-11-29T12:49:38Z"
+        },
+        {
+          "state": "queued",
+          "environment_url": "",
+          "log_url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46264259909/job/141350613069",
+          "created_at": "2026-11-29T12:49:38Z"
+        },
+        {
+          "state": "waiting",
+          "environment_url": "",
+          "log_url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46264259909/job/141350613069",
+          "created_at": "2026-11-29T12:49:37Z"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+GIT HISTORY SNAPSHOT
+Formatting: trailing whitespace omitted; commit SHAs and substantive output unchanged.
+Captured at UTC: 2026-11-29T12:55:15.814395+00:00
+HEAD at capture: 19b2fc0e54b8f776eb21be6f8c857a673e0bff93
+Source: read-only Git history extraction; not an individual terminal transcript.
+This snapshot predates the pending documentation commits.
+
+$ git log --graph --oneline --decorate --all
+* 19b2fc0 (HEAD -> main, origin/main, origin/HEAD) Rename acceptance-checklist (1).md to acceptance-checklist.md
+*   45fc1d4 Merge pull request #10 from nghiep2405/feature/resources-and-team
+|\
+| * 26f67f8 (origin/feature/resources-and-team) Delete docs/evidence/acceptance-checklist.md
+| * 2c1002a Add files via upload
+* | c14c627 Add files via upload
+* | 2ea3bd9 Delete docs/evidence/acceptance-checklist.md
+* |   22776b2 Merge pull request #9 from nghiep2405/fix/revert-navigation
+|\ \
+| * | b079de8 (origin/fix/revert-navigation) Add files via upload
+| * | fbc3eb2 Revert "chore(nav): Introduce broken practice navigation link for revert demo"
+|/ /
+* |   b3c81cc Merge pull request #8 from nghiep2405/feature/revert-demo-broken-nav
+|\ \
+| * | 2c6a1cb (origin/feature/revert-demo-broken-nav) chore(nav): Introduce broken practice navigation link for revert demo
+|/ /
+* |   ade8760 Merge pull request #6 from nghiep2405/feature/update-title-b
+|\ \
+| * \   5f8eba0 (origin/feature/update-title-b) Resolve homepage title conflict
+| |\ \
+| |/ /
+|/| |
+* | |   b9f7170 Merge pull request #7 from nghiep2405/feature/update-title-a
+|\ \ \
+| * | | a93a37a (origin/feature/update-title-a) Update homepage heading for conflict A
+|/ / /
+| * / fc22e96 Update hompage title from branch B
+|/ /
+* |   a05f957 Merge pull request #4 from nghiep2405/feature/python-basics
+|\ \
+| * | 283eaae (origin/feature/python-basics) Add files via upload
+| * | 5415d4a Add loops section with anchor id and practice link to python.html
+| * | 1dc6479 Add conditional statements section to python.html
+| * | 86d12b5 Add variables section with example and output to python.html
+* | |   3767dd2 Merge pull request #5 from nghiep2405/feature/resources-and-team
+|\ \ \
+| |/ /
+|/| /
+| |/
+| * a08fbe0 Add files via upload
+| * 8ef80ed docs(evidence): Add Nhut Anh Git workflow transcript
+| * a00219a Add files via upload
+| * 6f39c31 Add files via upload
+| * 047ff47 Add files via upload
+|/
+*   4eba212 Merge pull request #3 from nghiep2405/feature/learning-roadmap
+|\
+| * 6c8fa87 (origin/feature/learning-roadmap) Add navigation links and anchors to roadmap
+| * 4c2e3bf Add suggestion for roadmap.html
+| * 6283e36 Change and update the file roadmap.html
+* |   8042849 Merge pull request #2 from nghiep2405/feature/practice-exercises
+|\ \
+| |/
+|/|
+| * 0286086 (origin/feature/practice-exercises) docs(evidence): Add Truc Git workflow transcript
+| * 808c430 feat(practice-exercises): Add self-check checklist and study navigation
+| * f596b48 feat(practice-exercises): Add exercise 2 and exercise 3 with examples
+| * 2cb2dfd feat(practice-exercises): Add practice page introduction and exercise 1
+|/
+*   72b71de Merge pull request #1 from nghiep2405/feature/site-foundation
+|\
+| * 1491214 (origin/feature/site-foundation, feature/site-foundation) docs(evidence): Add Nghiep Git workflow transcript
+| * 69b367f feat(site-foundation): Connect all page shells through shared navigation
+| * 5d37fdc feat(site-foundation): Add StudyHub homepage introduction
+| * 49fef3f feat(site-foundation): Add shared HTML scaffold and simple stylesheet
+|/
+* e52fe01 Initialize project documentation and Git configuration
+
+$ git shortlog -sne --no-merges main
+    11	ldnanh2517 <ldnanh2517@clc.fitus.edu.vn>
+     5	Nguyen Trong Truc <nguyentrongtruc22@gmail.com>
+     5	Nguyễn An Nghiệp <nghiep2405@gmail.com>
+     4	levinhtrong2605-blue <levinhtrong2605@gmail.com>
+     4	nguyenthienvu9565 <nguyenthienvu9565@gmail.com>
+     2	Le Dang Nhut Anh <ldnanh2517@clc.fitus.edu.vn>
+
+$ git log --no-merges --format=%h | %an | %ae | %s main
+19b2fc0 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Rename acceptance-checklist (1).md to acceptance-checklist.md
+26f67f8 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Delete docs/evidence/acceptance-checklist.md
+c14c627 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
+2ea3bd9 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Delete docs/evidence/acceptance-checklist.md
+2c1002a | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
+b079de8 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
+fbc3eb2 | Le Dang Nhut Anh | ldnanh2517@clc.fitus.edu.vn | Revert "chore(nav): Introduce broken practice navigation link for revert demo"
+2c6a1cb | Nguyen Trong Truc | nguyentrongtruc22@gmail.com | chore(nav): Introduce broken practice navigation link for revert demo
+a93a37a | levinhtrong2605-blue | levinhtrong2605@gmail.com | Update homepage heading for conflict A
+fc22e96 | nguyenthienvu9565 | nguyenthienvu9565@gmail.com | Update hompage title from branch B
+283eaae | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
+a08fbe0 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
+8ef80ed | Le Dang Nhut Anh | ldnanh2517@clc.fitus.edu.vn | docs(evidence): Add Nhut Anh Git workflow transcript
+a00219a | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
+6f39c31 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
+047ff47 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
+5415d4a | nguyenthienvu9565 | nguyenthienvu9565@gmail.com | Add loops section with anchor id and practice link to python.html
+1dc6479 | nguyenthienvu9565 | nguyenthienvu9565@gmail.com | Add conditional statements section to python.html
+86d12b5 | nguyenthienvu9565 | nguyenthienvu9565@gmail.com | Add variables section with example and output to python.html
+6c8fa87 | levinhtrong2605-blue | levinhtrong2605@gmail.com | Add navigation links and anchors to roadmap
+0286086 | Nguyen Trong Truc | nguyentrongtruc22@gmail.com | docs(evidence): Add Truc Git workflow transcript
+4c2e3bf | levinhtrong2605-blue | levinhtrong2605@gmail.com | Add suggestion for roadmap.html
+808c430 | Nguyen Trong Truc | nguyentrongtruc22@gmail.com | feat(practice-exercises): Add self-check checklist and study navigation
+f596b48 | Nguyen Trong Truc | nguyentrongtruc22@gmail.com | feat(practice-exercises): Add exercise 2 and exercise 3 with examples
+2cb2dfd | Nguyen Trong Truc | nguyentrongtruc22@gmail.com | feat(practice-exercises): Add practice page introduction and exercise 1
+6283e36 | levinhtrong2605-blue | levinhtrong2605@gmail.com | Change and update the file roadmap.html
+1491214 | Nguyễn An Nghiệp | nghiep2405@gmail.com | docs(evidence): Add Nghiep Git workflow transcript
+69b367f | Nguyễn An Nghiệp | nghiep2405@gmail.com | feat(site-foundation): Connect all page shells through shared navigation
+5d37fdc | Nguyễn An Nghiệp | nghiep2405@gmail.com | feat(site-foundation): Add StudyHub homepage introduction
+49fef3f | Nguyễn An Nghiệp | nghiep2405@gmail.com | feat(site-foundation): Add shared HTML scaffold and simple stylesheet
+e52fe01 | Nguyễn An Nghiệp | nghiep2405@gmail.com | Initialize project documentation and Git configuration
+
+$ git log --no-merges --format=%h | %an | %ae | %s main -- docs/REPORT.md
+e52fe01 | Nguyễn An Nghiệp | nghiep2405@gmail.com | Initialize project documentation and Git configuration
+
+$ git branch -r
+  origin/HEAD -> origin/main
+  origin/feature/learning-roadmap
+  origin/feature/practice-exercises
+  origin/feature/python-basics
+  origin/feature/resources-and-team
+  origin/feature/revert-demo-broken-nav
+  origin/feature/site-foundation
+  origin/feature/update-title-a
+  origin/feature/update-title-b
+  origin/fix/revert-navigation
+  origin/main
+
+$ git tag -n

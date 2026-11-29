@@ -1,0 +1,150 @@
+Storage formatting: image paths updated; trailing whitespace omitted. Original command results and SHAs retained.
+================================================================================
+MINH CHỨNG XỬ LÝ MERGE CONFLICT (TASK 4)
+================================================================================
+- Dự án              : StudyHub (HOMEWORK-TDTT-GIT)
+- Repository         : https://github.com/nghiep2405/HOMEWORK-TDTT-GIT
+- Người tạo A        : Lê Vĩnh Trọng (levinhtrong2605-blue) — nhánh feature/update-title-a
+- Người tạo B & xử lý: Nguyễn Thiên Vũ (nguyenthienvu9565) — nhánh feature/update-title-b
+- File & dòng xung đột: index.html (thẻ <h1>)
+================================================================================
+
+--------------------------------------------------------------------------------
+PHẦN 1: THÔNG TIN ĐỐI CHIẾU SHA & PULL REQUEST
+--------------------------------------------------------------------------------
+- BASE_SHA (nền chung) : a05f957a5baa4bf1dd67cf132bfc8e551a2a9c1c
+  URL: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/a05f957a5baa4bf1dd67cf132bfc8e551a2a9c1c
+
+- SHA_A (nhánh A - T)  : a93a37a0499a3fe70774a0ff8d925f024dc0f482
+  URL: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/a93a37a0499a3fe70774a0ff8d925f024dc0f482
+
+- SHA_B (nhánh B - V)  : fc22e9672113b9cb38d5693182a0c3a555c9c47b
+  URL: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/fc22e9672113b9cb38d5693182a0c3a555c9c47b
+
+- MERGE_SHA (xử lý)    : 5f8eba0f147447f1f4f9e3371526aa8bba82813d
+  URL: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/5f8eba0f147447f1f4f9e3371526aa8bba82813d
+
+- Pull Request P06 (A) : https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/7
+- Pull Request P07 (B) : https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/6
+
+- Nội dung đối lập tại index.html (<h1>):
+  + Nhánh A (origin/main)  : <h1>StudyHub — Học Python từng bước</h1>
+  + Nhánh B (HEAD)         : <h1>StudyHub — Bắt đầu hành trình lập trình</h1>
+  + Tiêu đề cuối thống nhất: <h1>StudyHub — Cẩm nang Tư duy tính toán và Python</h1>
+
+- Ảnh minh chứng liên quan:
+  + Trước khi xử lý : docs/images/conflict-before.jpg
+  + Sau khi xử lý   : docs/images/conflict-after.jpg
+
+
+--------------------------------------------------------------------------------
+PHẦN 2: KÍCH HOẠT CONFLICT TRÊN NHÁNH B (TRƯỚC KHI SỬA)
+--------------------------------------------------------------------------------
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/update-title-b)
+$ git merge origin/main
+Auto-merging index.html
+CONFLICT (content): Merge conflict in index.html
+Automatic merge failed; fix conflicts and then commit the result.
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/update-title-b|MERGING)
+$ git status
+On branch feature/update-title-b
+Your branch is up to date with 'origin/feature/update-title-b'.
+
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   index.html
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/update-title-b|MERGING)
+$ git diff
+diff --cc index.html
+index 1d9b814,edb6760..0000000
+--- a/index.html
++++ b/index.html
+@@@ -26,7 -26,7 +26,11 @@@
+    </header>
+
+    <main id="main-content" class="container">
+++<<<<<<< HEAD
+ +    <h1>StudyHub — Bắt đầu hành trình lập trình</h1>
+++=======
++     <h1>StudyHub — Học Python từng bước</h1>
+++>>>>>>> origin/main
+      <section class="panel" aria-labelledby="introduction">
+        <h2 id="introduction">Từng bước làm quen với lập trình</h2>
+        <p>StudyHub là cẩm nang ngắn dành cho sinh viên mới học lập trình. Bạn có thể theo một lộ trình học, đọc ví dụ Python và vận dụng kiến thức vào các bài tập nhỏ.</p>
+
+
+--------------------------------------------------------------------------------
+PHẦN 3: GIẢI QUYẾT CONFLICT, TẠO MERGE COMMIT & PUSH NHÁNH B
+--------------------------------------------------------------------------------
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/update-title-b|MERGING)
+$ git add index.html
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/update-title-b|MERGING)
+$ git commit -m "Resolve homepage title conflict"
+[feature/update-title-b 5f8eba0] Resolve homepage title conflict
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/update-title-b)
+$ git status
+On branch feature/update-title-b
+Your branch is ahead of 'origin/feature/update-title-b' by 3 commits.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/update-title-b)
+$ git show --stat HEAD
+commit 5f8eba0f147447f1f4f9e3371526aa8bba82813d (HEAD -> feature/update-title-b)
+Merge: fc22e96 b9f7170
+Author: nguyenthienvu9565 <nguyenthienvu9565@gmail.com>
+Date:   Sun Nov 29 17:12:58 2026 +0700
+
+    Resolve homepage title conflict
+
+ index.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/update-title-b)
+$ git log --graph --oneline -12
+*   5f8eba0 (HEAD -> feature/update-title-b) Resolve homepage title conflict
+|\
+| *   b9f7170 (origin/main, origin/HEAD) Merge pull request #7 from nghiep2405/feature/update-title-a
+| |\
+| | * a93a37a (origin/feature/update-title-a) Update homepage heading for conflict A
+| |/
+* / fc22e96 (origin/feature/update-title-b) Update hompage title from branch B
+|/
+*   a05f957 (main) Merge pull request #4 from nghiep2405/feature/python-basics
+|\
+| * 283eaae (origin/feature/python-basics) Add files via upload
+| * 5415d4a (feature/python-basics) Add loops section with anchor id and practice link to python.html
+| * 1dc6479 Add conditional statements section to python.html
+| * 86d12b5 Add variables section with example and output to python.html
+* |   3767dd2 Merge pull request #5 from nghiep2405/feature/resources-and-team
+|\ \
+| |/
+|/|
+| * a08fbe0 (origin/resources-and-team) Add files via upload
+| * 8ef80ed docs(evidence): Add Nhut Anh Git workflow transcript
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/update-title-b)
+$ git push origin feature/update-title-b
+info: please complete authentication in your browser...
+Enumerating objects: 7, done.
+Counting objects: 100% (7/7), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 357 bytes | 119.00 KiB/s, done.
+Total 3 (delta 2), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+To https://github.com/nghiep2405/HOMEWORK-TDTT-GIT.git
+   fc22e96..5f8eba0  feature/update-title-b -> feature/update-title-b

@@ -1,6 +1,26 @@
+TASK 5 - REVERT EVIDENCE
+Formatting: trailing whitespace omitted; commit SHAs and substantive output unchanged.
+Source: read-only extraction from actual Git commits; this file does not claim a new revert execution.
+Verified main: 19b2fc0e54b8f776eb21be6f8c857a673e0bff93
+Broken commit by Nguyen Trong Truc: 2c6a1cbaaddb995501f1f160b781233159b45f05
+Revert commit by Le Dang Nhut Anh: fbc3eb2ad2d956942c9222d44434822488414c1a
+Broken PR: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/8
+Revert PR: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/9
+Broken commit: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/2c6a1cbaaddb995501f1f160b781233159b45f05
+Revert commit: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/fbc3eb2ad2d956942c9222d44434822488414c1a
+
+Verification: both commits remain ancestors of main.
+Verification: revert commit message explicitly identifies the broken commit.
+Verification: index.html at the revert commit is byte-identical to the file before the broken commit.
+Verification: index.html at current main remains byte-identical to the restored file.
+Actual demo target: practice-broken.html; restored target: practice.html.
+
+$ git show --format=fuller 2c6a1cbaaddb995501f1f160b781233159b45f05 -- index.html
 commit 2c6a1cbaaddb995501f1f160b781233159b45f05
-Author: Nguyen Trong Truc <nguyentrongtruc22@gmail.com>
-Date:   Sun Nov 29 18:04:28 2026 +0700
+Author:     Nguyen Trong Truc <nguyentrongtruc22@gmail.com>
+AuthorDate: Sun Nov 29 18:04:28 2026 +0700
+Commit:     Nguyen Trong Truc <nguyentrongtruc22@gmail.com>
+CommitDate: Sun Nov 29 18:04:28 2026 +0700
 
     chore(nav): Introduce broken practice navigation link for revert demo
 
@@ -17,12 +37,16 @@ index 1599eba..b3a0cd6 100644
            <li><a href="resources.html">Tài nguyên</a></li>
            <li><a href="about.html">Về nhóm</a></li>
          </ul>
+
+$ git show --format=fuller fbc3eb2ad2d956942c9222d44434822488414c1a -- index.html
 commit fbc3eb2ad2d956942c9222d44434822488414c1a
-Author: Le Dang Nhut Anh <EMAIL_REDACTED>
-Date:   Sun Nov 29 18:17:25 2026 +0700
+Author:     Le Dang Nhut Anh <ldnanh2517@clc.fitus.edu.vn>
+AuthorDate: Sun Nov 29 18:17:25 2026 +0700
+Commit:     Le Dang Nhut Anh <ldnanh2517@clc.fitus.edu.vn>
+CommitDate: Sun Nov 29 18:17:25 2026 +0700
 
     Revert "chore(nav): Introduce broken practice navigation link for revert demo"
-    
+
     This reverts commit 2c6a1cbaaddb995501f1f160b781233159b45f05.
 
 diff --git a/index.html b/index.html

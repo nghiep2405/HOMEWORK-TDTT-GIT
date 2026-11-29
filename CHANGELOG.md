@@ -1,15 +1,23 @@
 # Changelog
 
-Các thay đổi đáng chú ý được ghi theo phiên bản. Phần `Unreleased` chứa thay đổi đang phát triển; chỉ chuyển sang `1.0.0` với ngày phát hành thực tế khi chuẩn bị release.
-
 ## [Unreleased]
 
 ### Added
 
-- Khởi tạo README với mục tiêu bài tập Git, thông tin 5 thành viên, phạm vi và quy trình cộng tác.
-- Thêm `.gitignore` và `.gitattributes` để quản lý file môi trường và line ending.
-- Thêm khung báo cáo Markdown `docs/REPORT.md`, gồm tổng quan, đóng góp cá nhân và Task 1–7.
-- Chuẩn bị `docs/images/` và `docs/evidence/` để lưu minh chứng phát sinh trong quá trình làm.
-- Thêm `.nojekyll` cho phương án xuất bản website tĩnh bằng GitHub Pages sau này.
+- 6 trang StudyHub: trang chủ, lộ trình, Python cơ bản, thực hành, tài nguyên và giới thiệu nhóm.
+- Navigation thống nhất và một stylesheet dùng chung.
+- 3 ví dụ Python có output; 3 bài tập có dữ liệu mẫu, gợi ý và trường hợp biên.
+- Thông tin 5 thành viên, liên kết GitHub và 4 nguồn học tập.
+- GitHub Pages xuất bản từ `main` và thư mục root; deployment đầu tiên thành công ngày 29/11/2026.
+- Báo cáo tổng hợp, lịch sử commit, bảng PR/review và kiểm tra website đã triển khai.
+- Minh chứng conflict trước/sau, revert và ảnh deployment/homepage.
 
-Chưa có release hoặc tag `v1.0.0`; chưa ghi nhận tính năng website, conflict, revert hay deployment đã hoàn thành.
+### Fixed
+
+- Giải quyết xung đột heading giữa hai nhánh của Trọng và Vũ; thống nhất tiêu đề homepage.
+- Nhựt Anh dùng `git revert` để hoàn tác commit của Trực đổi link thực hành thành `practice-broken.html`; link đã trở lại `practice.html`.
+- Đồng bộ đường dẫn ảnh conflict và chuẩn hóa line ending của minh chứng revert.
+
+### Release status
+
+Chưa tạo hoặc push tag `v1.0.0`. Khi P14 được review và chốt, chuyển nội dung phù hợp sang mục `[1.0.0]` với ngày phát hành thực tế. Output tag và cập nhật sau phát hành thuộc P15.

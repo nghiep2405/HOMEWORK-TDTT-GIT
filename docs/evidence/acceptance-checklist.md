@@ -1,36 +1,41 @@
-# A05 — Bảng kiểm tích hợp StudyHub
+# Bảng kiểm tích hợp và GitHub Pages
 
-**Trạng thái:** Kiểm tra tĩnh bản ghép cục bộ; chưa nghiệm thu GitHub Pages.
+**Ngày kiểm tra:** 29/11/2026. **SHA:** `19b2fc0e54b8f776eb21be6f8c857a673e0bff93`.
+**Nguồn:** File được tải trực tiếp từ [GitHub Pages](https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/); [workflow thành công](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46264259909).
 
-## Phạm vi
+## Phạm vi và kết quả
 
-- Nền: `HOMEWORK-TDTT-GIT-feature-resources-and-team (1).zip`.
-- Thay `python.html` trong bản kiểm tra bằng file từ `HOMEWORK-TDTT-GIT-feature-python-basics.zip`.
-- Không sửa repository, không merge branch, không xác nhận trạng thái triển khai.
+Đã tải và phân tích nội dung được phục vụ trên Pages, so sánh với nguồn local, chạy ví dụ Python và đối chiếu dữ liệu mẫu bài tập. Đây là kiểm tra HTTP/tĩnh; chưa ghi nhận một lượt kiểm thử trực quan toàn bộ trang của Nhựt Anh.
 
-## Kết quả kiểm tra sơ bộ
-
-| Hạng mục | Kết quả | Ghi chú |
+| Tài nguyên | HTTP | Nội dung |
 |---|---|---|
-| index.html | Đạt | Có nội dung trang chủ |
-| roadmap.html | Đạt | Có nội dung; liên kết python.html#loops có đích |
-| python.html | Đạt | 3 mục kiến thức và ví dụ |
-| practice.html | Đạt về sự hiện diện nội dung | Chưa kiểm thử lại toàn bộ lời giải trong lần này |
-| resources.html | Đạt | 4 nguồn học |
-| about.html | Đạt | 5 thành viên và liên kết GitHub |
-| Navigation và CSS | Đạt kiểm tra tĩnh | 62 tham chiếu nội bộ (bao gồm CSS và anchor), không phát hiện đích thiếu |
-| Ví dụ Python | Đạt | Chạy 3 ví dụ, kết quả khớp output: biến, xếp loại Khá, tổng 15 |
-| Không còn trang khung | Đạt | Cả 6 trang có nội dung trong bản ghép |
+| [index.html](https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/index.html) | HTTP 200 | Khớp mã nguồn `19b2fc0` |
+| [roadmap.html](https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/roadmap.html) | HTTP 200 | Khớp mã nguồn `19b2fc0` |
+| [python.html](https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/python.html) | HTTP 200 | Khớp mã nguồn `19b2fc0` |
+| [practice.html](https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/practice.html) | HTTP 200 | Khớp mã nguồn `19b2fc0` |
+| [resources.html](https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/resources.html) | HTTP 200 | Khớp mã nguồn `19b2fc0` |
+| [about.html](https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/about.html) | HTTP 200 | Khớp mã nguồn `19b2fc0` |
+| [assets/css/style.css](https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/assets/css/style.css) | HTTP 200 | Khớp mã nguồn `19b2fc0` |
 
-## Nghiệm thu chính thức sau P09 và deployment
+| Kiểm tra | Kết quả |
+|---|---|
+| 6 trang có nội dung riêng, không còn shell | Đạt |
+| 36 liên kết navigation; đúng mục đang mở | Đạt |
+| 62 tham chiếu nội bộ, gồm CSS và anchor | Đạt, không thiếu đích |
+| Cấu trúc HTML, ID/ARIA, marker conflict | Đạt |
+| 3 ví dụ Python | Chạy trực tiếp code trong trang; output khớp cả 3 |
+| 3 bài tập | 10 trường hợp tính toán theo gợi ý đạt; không có chương trình lời giải hoàn chỉnh trong HTML để chạy |
+| Thông tin nhóm | Đúng 5 tên, MSSV và GitHub đã đối chiếu với kế hoạch |
+| Revert | Hai commit còn trong main; file sau revert khớp trước lỗi; link đã phục hồi |
+| Tài liệu | Link nội bộ và minh chứng sẽ được kiểm tra lại sau lần cập nhật tài liệu này |
 
-- [ ] Xác nhận P04, P03 và P05 đã merge, không còn nội dung trang khung trên main.
-- [ ] Xác nhận commit lỗi navigation đã được revert bằng Git.
-- [ ] Kiểm tra không còn marker conflict.
-- [ ] Mở cả 6 trang trên URL GitHub Pages thực tế, kiểm tra nội dung, navigation và CSS tải được.
-- [ ] Đối chiếu các ví dụ/lời giải bài tập với Vũ và Trực.
-- [ ] Đối chiếu thông tin 5 thành viên.
-- [ ] Kiểm tra README, REPORT và các link minh chứng cùng Nghiệp.
-- [ ] Ghi URL Pages, thời điểm kiểm tra, kết quả và lỗi thực tế nếu có.
+Chi tiết máy đọc được: [pages-check.json](pages-check.json). Trạng thái GitHub: [github-audit.json](github-audit.json).
 
-**Kết luận:** Bản ghép kiểm tra cục bộ đủ 6 trang và không phát hiện lỗi đường dẫn nội bộ. Chưa xác nhận các branch đã merge, trạng thái revert hoặc website công khai. Không dùng bảng này để tuyên bố A05 đã hoàn tất trước khi nghiệm thu Pages.
+## Phần người thực hiện cần xác nhận
+
+- Nhựt Anh mở lần lượt 6 trang trên trình duyệt, bấm navigation, xác nhận CSS và nội dung hiển thị đúng; tự ghi kết quả và thời điểm vào phần báo cáo của mình.
+- Vũ/Trực xác nhận kết quả tự chạy ví dụ và kiểm tra bài tập của mình khi đóng góp báo cáo.
+- Cả nhóm tự đối chiếu thông tin cá nhân; Nghiệp chốt liên kết minh chứng trong bản nộp.
+- Sau P14, kiểm tra deployment của SHA mới trước khi tạo tag.
+
+**Kết luận:** Bản `19b2fc0` đã deploy thành công và đạt các kiểm tra HTTP/tĩnh nêu trên. Việc tự xác nhận của các thành viên, P14 và tag còn chờ; không đánh dấu thay cho người chưa thực hiện.
