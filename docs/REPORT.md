@@ -82,7 +82,7 @@ Cùng ba commit được dùng cho Task 1 và Task 2, không cộng thành sáu 
 
 ### 2.6. Tài nguyên, giới thiệu nhóm, revert và tích hợp
 
-**Người ghi tên xác nhận phần báo cáo:** ____________________.
+**Người ghi tên xác nhận phần báo cáo:** Lê Đặng Nhựt Anh.
 
 **Nhiệm vụ và kết quả:** Hoàn thiện `resources.html` với 4 nguồn học và `about.html` với đúng 5 tên/MSSV/GitHub qua PR #5; bổ sung bảng kiểm qua PR #10. Có [transcript Git](evidence/git-nhutanh.txt).
 
