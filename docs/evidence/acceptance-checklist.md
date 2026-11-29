@@ -36,6 +36,10 @@ Chi tiết máy đọc được: [pages-check.json](pages-check.json). Trạng t
 - Nhựt Anh mở lần lượt 6 trang trên trình duyệt, bấm navigation, xác nhận CSS và nội dung hiển thị đúng; tự ghi kết quả và thời điểm vào phần báo cáo của mình.
 - Vũ/Trực xác nhận kết quả tự chạy ví dụ và kiểm tra bài tập của mình khi đóng góp báo cáo.
 - Cả nhóm tự đối chiếu thông tin cá nhân; Nghiệp chốt liên kết minh chứng trong bản nộp.
-- Chưa tạo tag `v1.0.0` tại thời điểm kiểm tra.
+- Annotated tag `v1.0.0` đã được đối chiếu local/remote trong minh chứng phát hành.
 
-**Kết luận:** Bản `2f962a2` đã deploy thành công và đạt các kiểm tra HTTP/tĩnh nêu trên. Các xác nhận trực quan chưa có nguồn ghi nhận được giữ riêng với kết quả HTTP/tĩnh; tag chưa được tạo.
+**Kết luận:** Bản `2f962a2` đã deploy thành công và đạt các kiểm tra HTTP/tĩnh nêu trên. Các xác nhận trực quan chưa có nguồn ghi nhận được giữ riêng với kết quả HTTP/tĩnh; tag đã được xác minh riêng trong minh chứng phát hành.
+
+## Kết quả xác minh phát hành
+
+Tag [v1.0.0](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/tree/v1.0.0) tại `225b3e870f3453cefdba283a13e80a66d82944f3`; [deployment phát hành](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46274302494) thành công. [Output đối chiếu](release.txt).

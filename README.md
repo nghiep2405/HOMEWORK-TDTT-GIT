@@ -9,7 +9,7 @@ Cẩm nang Tư duy tính toán và Python cơ bản dành cho sinh viên mới h
 
 ## Trạng thái
 
-Đã tích hợp 6 trang, thực hiện conflict/revert và triển khai GitHub Pages thành công. Bản main đã kiểm tra là `2f962a2`; 6 trang và CSS trả HTTP 200, 62 tham chiếu nội bộ hợp lệ. Tài liệu đang được chốt cho bản phát hành; **chưa tạo tag `v1.0.0`**.
+Đã phát hành [v1.0.0](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/tree/v1.0.0) tại commit `225b3e8`; annotated tag đã có trên GitHub và [deployment phát hành](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46274302494) thành công. Website có 6 trang; các kiểm tra HTTP/tĩnh được lưu cùng báo cáo. Main có thể có thêm commit tài liệu minh chứng sau tag.
 
 ## Nội dung website
 
@@ -56,3 +56,5 @@ Riêng phần xác nhận báo cáo cá nhân, nhóm thống nhất chỉnh `doc
 - [Changelog](CHANGELOG.md).
 
 Minh chứng được trích từ thao tác và lịch sử thật. Bảng tác giả báo cáo được đối chiếu theo commit; tên được điền trong bản tổng hợp không thay thế commit cá nhân.
+
+Minh chứng phát hành: [release.txt](docs/evidence/release.txt), [release.json](docs/evidence/release.json).

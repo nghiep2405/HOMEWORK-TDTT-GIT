@@ -1,0 +1,30 @@
+StudyHub v1.0.0 - verified release evidence
+Formatting: trailing whitespace omitted; substantive Git output retained.
+Checked at UTC: 2026-11-29T14:48:06.178867+00:00
+Release commit: 225b3e870f3453cefdba283a13e80a66d82944f3
+Annotated tag object: 76472eb218db2a4b121c6fc4d162262576dcca0d
+Tag URL: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/tree/v1.0.0
+Website: https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/
+Successful Pages workflow: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46274302494
+Verified: local/remote annotated tag objects and dereferenced commits match.
+Verified: remote main and successful deployment point to the release commit.
+Verified: HTML/CSS are unchanged since the recorded HTTP checks.
+
+$ git show --no-patch --format=fuller v1.0.0
+tag v1.0.0
+Tagger:     Nguyễn An Nghiệp <nghiep2405@gmail.com>
+TaggerDate: Sun Nov 29 21:44:59 2026 +0700
+
+Release StudyHub v1.0.0
+
+commit 225b3e870f3453cefdba283a13e80a66d82944f3
+Author:     Nguyễn An Nghiệp <nghiep2405@gmail.com>
+AuthorDate: Sun Nov 29 21:42:14 2026 +0700
+Commit:     Nguyễn An Nghiệp <nghiep2405@gmail.com>
+CommitDate: Sun Nov 29 21:42:14 2026 +0700
+
+    docs(release): Finalize StudyHub v1.0.0 documents
+
+$ git ls-remote --tags origin refs/tags/v1.0.0 refs/tags/v1.0.0^{}
+76472eb218db2a4b121c6fc4d162262576dcca0d	refs/tags/v1.0.0
+225b3e870f3453cefdba283a13e80a66d82944f3	refs/tags/v1.0.0^{}

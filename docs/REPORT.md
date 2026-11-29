@@ -1,8 +1,8 @@
 # Báo cáo Homework 07 — Git & GitHub
 
 **Dự án:** StudyHub — Cẩm nang Tư duy tính toán và Python cơ bản.
-**Cập nhật:** 29/11/2026; main đã đồng bộ tại `2f962a2`.
-**Trạng thái:** Website đã triển khai; đang hoàn thiện báo cáo và chuẩn bị release. Chưa có tag `v1.0.0`.
+**Cập nhật:** 29/11/2026; bản phát hành `v1.0.0` tại `225b3e8`.
+**Trạng thái:** Đã phát hành `v1.0.0`; đã xác minh tag remote và deployment đúng commit.
 
 Đây là bản tổng hợp từ Git, GitHub và kiểm tra website thật. Nhiệm vụ, minh chứng và tên đã được tổng hợp đầy đủ. Các commit REPORT thực tế được liệt kê ở mục 3.7; việc điền tên trong bản tổng hợp không được tính thành commit của người khác. Các PR được dẫn bằng số và URL GitHub thực tế.
 
@@ -159,26 +159,27 @@ Cùng ba commit được dùng cho Task 1 và Task 2, không cộng thành sáu 
 
 ### 3.6. Task 6 — Deployment and Release
 
-**Work completed:** Xuất bản từ `main` và `/(root)` với `.nojekyll`. [Deployment đầu tiên](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46264259909) thành công tại `19b2fc0`. [Deployment main gần nhất](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46272108565) thành công lúc **29/11/2026 21:19:00 UTC+7**, SHA `2f962a28cb8404f9c019d93a9bbdd00a545f1fe3`. Đã kiểm tra lại: cả 6 HTML và CSS trả HTTP 200, nội dung khớp mã nguồn local; mã website không đổi qua các commit báo cáo.
+**Work completed:** Website được xuất bản từ `main` và `/(root)` với `.nojekyll`. Annotated tag [v1.0.0](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/tree/v1.0.0) đã được tạo và push, trỏ vào commit `225b3e870f3453cefdba283a13e80a66d82944f3`. [deployment phát hành](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46274302494) của đúng SHA đã thành công. HTML/CSS không đổi so với bản đã đạt kiểm tra HTTP/tĩnh.
 
-**Evidence:** [Kết quả HTTP/nội dung](evidence/pages-check.json), [deployment và SHA](evidence/github-audit.json), ảnh ghép dưới đây ghi nhận deployment đầu tiên và homepage công khai. Trạng thái deployment mới hơn được chứng minh riêng bằng URL/SHA và snapshot API, không gán ảnh cũ cho lượt chạy mới.
+**Evidence:** [Output Git thực tế](evidence/release.txt), [đối chiếu tag/deployment](evidence/release.json), [kiểm tra Pages](evidence/pages-check.json) và [lịch sử Git](evidence/history.txt). Ảnh dưới đây ghi deployment đầu tiên; bằng chứng phiên bản phát hành nằm ở URL/SHA nêu trên.
 
-![Deployment thành công và homepage công khai](images/deploy.png)
+![Deployment ban đầu và homepage công khai](images/deploy.png)
 
-**Result:** Website đã triển khai và kiểm tra thành công. Tài liệu phát hành được hoàn thiện trực tiếp trên `main`. **Chưa tạo tag `v1.0.0`**; trạng thái tag chỉ được cập nhật sau khi đã tạo và push thật.
+**Result:** Đã phát hành `v1.0.0`. Tag giữ tại commit phát hành; tài liệu minh chứng được bổ sung trên `main` sau tag.
 
 ### 3.7. Task 7 — Project Report
 
-**Work completed:** Báo cáo có ba phần chính, đầy đủ nhiệm vụ, tên thành viên và SHA/PR/review/deployment thật. Nghiệp đã push bản tổng hợp, sau đó Trực, Nhựt Anh và Vũ có các commit bổ sung trực tiếp trên `main`. Các ô tên còn lại được điền theo phân công, không thay đổi tác giả lịch sử.
+**Work completed:** Báo cáo có đủ tổng quan, đóng góp và Task 1–7, liên kết tới code, commit, PR/review, conflict, revert và bản phát hành. Các tên trong bảng nhiệm vụ được phân biệt với tác giả commit thực tế.
 
-**Evidence:** [Lịch sử REPORT trên GitHub](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commits/main/docs/REPORT.md), [history.txt](evidence/history.txt) và bảng commit sau bootstrap:
+**Evidence:** [Lịch sử REPORT trên GitHub](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commits/main/docs/REPORT.md), [history.txt](evidence/history.txt) và bảng commit sau bootstrap dưới đây. Snapshot được chốt tại commit phát hành `225b3e8`, trước commit bổ sung minh chứng sau tag.
 
 | Thành viên | Commit REPORT thực tế | Nội dung |
 |---|---|---|
-| Nguyễn An Nghiệp | [`06b8f00`](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/06b8f0077b8a50b937eef844cef4a9ef39f2b2d1) | Tổng hợp REPORT, README, CHANGELOG và minh chứng |
-| Nguyễn Trọng Trực | [`0199ba5`](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/0199ba5cb2ff12a5609c4aa8d8124513151615d4) | Sửa REPORT và bổ sung transcript của Vũ |
-| Lê Đặng Nhựt Anh | [`380fcfe`](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/380fcfe8deef5377fd12b1ffe183ecc0fb61d783) | Cập nhật phần xác nhận của mình |
-| Nguyễn Thiên Vũ | [`2f962a2`](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/2f962a28cb8404f9c019d93a9bbdd00a545f1fe3) | Chỉnh phần báo cáo của mình |
-| Lê Vĩnh Trọng | Chưa có commit REPORT riêng trong snapshot | Tên và nội dung phần 2.3 được điền trong bản tổng hợp theo phân công |
+| Nguyễn An Nghiệp | [`06b8f00`](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/06b8f0077b8a50b937eef844cef4a9ef39f2b2d1) | docs(report): Complete report content and Nghiep contribution |
+| Nguyễn Trọng Trực | [`0199ba5`](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/0199ba5cb2ff12a5609c4aa8d8124513151615d4) | add thêm cho báo cáo |
+| Lê Đặng Nhựt Anh | [`380fcfe`](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/380fcfe8deef5377fd12b1ffe183ecc0fb61d783) | Update confirmation section in REPORT.md |
+| Nguyễn Thiên Vũ | [`2f962a2`](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/2f962a28cb8404f9c019d93a9bbdd00a545f1fe3) | chỉnh |
+| Nguyễn An Nghiệp | [`225b3e8`](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/225b3e870f3453cefdba283a13e80a66d82944f3) | docs(release): Finalize StudyHub v1.0.0 documents |
+| Lê Vĩnh Trọng | Chưa có commit REPORT riêng trong snapshot | Tên và nội dung được ghi theo bản tổng hợp |
 
-**Result:** Đã có 4 commit báo cáo sau bootstrap từ 4 tác giả, đạt tối thiểu 3 commit báo cáo. Trọng chưa có commit REPORT riêng trong snapshot; tên được điền bởi người tổng hợp không thay thế commit đó. Các phần báo cáo cá nhân được cập nhật trực tiếp trên `main` theo thống nhất của nhóm.
+**Result:** Có 5 commit REPORT sau bootstrap từ 4 tác giả trong snapshot, đạt tối thiểu 3 commit báo cáo. Trọng chưa có commit REPORT riêng; tên trong bản tổng hợp không được tính thành commit của người khác. Bằng chứng tag/deployment sau phát hành được bổ sung trực tiếp trên `main`; tag giữ nguyên ở commit phát hành.

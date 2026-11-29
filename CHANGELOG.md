@@ -2,7 +2,7 @@
 
 ## [1.0.0] - 2026-11-29
 
-**Trạng thái:** Bản chuẩn bị phát hành, chưa tạo tag `v1.0.0`.
+**Trạng thái:** Đã phát hành; annotated tag `v1.0.0` đã được push và deployment đúng SHA đã thành công.
 
 ### Added
 
@@ -22,4 +22,4 @@
 
 ### Release status
 
-Đã chuẩn bị tài liệu release và kiểm tra deployment `main`. Chưa tạo/push tag `v1.0.0`; bằng chứng tag và SHA sẽ được ghi nhận sau khi thao tác phát hành thực sự hoàn tất.
+Tag [v1.0.0](https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/tree/v1.0.0) trỏ vào `225b3e870f3453cefdba283a13e80a66d82944f3`. Bằng chứng đối chiếu tag và deployment: [release.txt](docs/evidence/release.txt).

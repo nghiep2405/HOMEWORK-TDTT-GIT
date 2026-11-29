@@ -1,12 +1,11 @@
 GIT HISTORY SNAPSHOT
-Formatting: trailing whitespace omitted; commit SHAs and substantive output unchanged.
-Captured at UTC: 2026-11-29T14:28:43.203947+00:00
-HEAD at capture: 2f962a28cb8404f9c019d93a9bbdd00a545f1fe3
-Source: read-only Git history extraction; not an individual terminal transcript.
-Pending P14 changes are not yet committed and are not included in the counts.
+Captured at UTC: 2026-11-29T14:48:06.178867+00:00
+HEAD at capture: 225b3e870f3453cefdba283a13e80a66d82944f3
+Snapshot includes the release tag and predates the P15 evidence commit.
 
 $ git log --graph --oneline --decorate --all
-* 2f962a2 (HEAD -> main, origin/main, origin/HEAD) chỉnh
+* 225b3e8 (HEAD -> main, tag: v1.0.0, origin/main, origin/HEAD) docs(release): Finalize StudyHub v1.0.0 documents
+* 2f962a2 chỉnh
 * 380fcfe Update confirmation section in REPORT.md
 * 0199ba5 add thêm cho báo cáo
 * 06b8f00 docs(report): Complete report content and Nghiep contribution
@@ -80,51 +79,15 @@ $ git log --graph --oneline --decorate --all
 
 $ git shortlog -sne --no-merges main
 12	ldnanh2517 <ldnanh2517@clc.fitus.edu.vn>
-     6	Nguyễn An Nghiệp <nghiep2405@gmail.com>
+     7	Nguyễn An Nghiệp <nghiep2405@gmail.com>
      5	Nguyen Trong Truc <nguyentrongtruc22@gmail.com>
      5	nguyenthienvu9565 <nguyenthienvu9565@gmail.com>
      4	levinhtrong2605-blue <levinhtrong2605@gmail.com>
      2	Le Dang Nhut Anh <ldnanh2517@clc.fitus.edu.vn>
      1	nguyentrongtruc22-ship-it <nguyentrongtruc22@gmail.com>
 
-$ git log --no-merges --format=%h | %an | %ae | %s main
-2f962a2 | nguyenthienvu9565 | nguyenthienvu9565@gmail.com | chỉnh
-380fcfe | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Update confirmation section in REPORT.md
-0199ba5 | nguyentrongtruc22-ship-it | nguyentrongtruc22@gmail.com | add thêm cho báo cáo
-06b8f00 | Nguyễn An Nghiệp | nghiep2405@gmail.com | docs(report): Complete report content and Nghiep contribution
-19b2fc0 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Rename acceptance-checklist (1).md to acceptance-checklist.md
-26f67f8 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Delete docs/evidence/acceptance-checklist.md
-c14c627 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
-2ea3bd9 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Delete docs/evidence/acceptance-checklist.md
-2c1002a | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
-b079de8 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
-fbc3eb2 | Le Dang Nhut Anh | ldnanh2517@clc.fitus.edu.vn | Revert "chore(nav): Introduce broken practice navigation link for revert demo"
-2c6a1cb | Nguyen Trong Truc | nguyentrongtruc22@gmail.com | chore(nav): Introduce broken practice navigation link for revert demo
-a93a37a | levinhtrong2605-blue | levinhtrong2605@gmail.com | Update homepage heading for conflict A
-fc22e96 | nguyenthienvu9565 | nguyenthienvu9565@gmail.com | Update hompage title from branch B
-283eaae | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
-a08fbe0 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
-8ef80ed | Le Dang Nhut Anh | ldnanh2517@clc.fitus.edu.vn | docs(evidence): Add Nhut Anh Git workflow transcript
-a00219a | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
-6f39c31 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
-047ff47 | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Add files via upload
-5415d4a | nguyenthienvu9565 | nguyenthienvu9565@gmail.com | Add loops section with anchor id and practice link to python.html
-1dc6479 | nguyenthienvu9565 | nguyenthienvu9565@gmail.com | Add conditional statements section to python.html
-86d12b5 | nguyenthienvu9565 | nguyenthienvu9565@gmail.com | Add variables section with example and output to python.html
-6c8fa87 | levinhtrong2605-blue | levinhtrong2605@gmail.com | Add navigation links and anchors to roadmap
-0286086 | Nguyen Trong Truc | nguyentrongtruc22@gmail.com | docs(evidence): Add Truc Git workflow transcript
-4c2e3bf | levinhtrong2605-blue | levinhtrong2605@gmail.com | Add suggestion for roadmap.html
-808c430 | Nguyen Trong Truc | nguyentrongtruc22@gmail.com | feat(practice-exercises): Add self-check checklist and study navigation
-f596b48 | Nguyen Trong Truc | nguyentrongtruc22@gmail.com | feat(practice-exercises): Add exercise 2 and exercise 3 with examples
-2cb2dfd | Nguyen Trong Truc | nguyentrongtruc22@gmail.com | feat(practice-exercises): Add practice page introduction and exercise 1
-6283e36 | levinhtrong2605-blue | levinhtrong2605@gmail.com | Change and update the file roadmap.html
-1491214 | Nguyễn An Nghiệp | nghiep2405@gmail.com | docs(evidence): Add Nghiep Git workflow transcript
-69b367f | Nguyễn An Nghiệp | nghiep2405@gmail.com | feat(site-foundation): Connect all page shells through shared navigation
-5d37fdc | Nguyễn An Nghiệp | nghiep2405@gmail.com | feat(site-foundation): Add StudyHub homepage introduction
-49fef3f | Nguyễn An Nghiệp | nghiep2405@gmail.com | feat(site-foundation): Add shared HTML scaffold and simple stylesheet
-e52fe01 | Nguyễn An Nghiệp | nghiep2405@gmail.com | Initialize project documentation and Git configuration
-
 $ git log --no-merges --format=%h | %an | %ae | %s main -- docs/REPORT.md
+225b3e8 | Nguyễn An Nghiệp | nghiep2405@gmail.com | docs(release): Finalize StudyHub v1.0.0 documents
 2f962a2 | nguyenthienvu9565 | nguyenthienvu9565@gmail.com | chỉnh
 380fcfe | ldnanh2517 | ldnanh2517@clc.fitus.edu.vn | Update confirmation section in REPORT.md
 0199ba5 | nguyentrongtruc22-ship-it | nguyentrongtruc22@gmail.com | add thêm cho báo cáo
@@ -145,3 +108,4 @@ origin/HEAD -> origin/main
   origin/main
 
 $ git tag -n
+v1.0.0          Release StudyHub v1.0.0

@@ -166,5 +166,11 @@
   ],
   "external_resource_content_validated": false,
   "algorithm_results_source_sha": "19b2fc0e54b8f776eb21be6f8c857a673e0bff93",
-  "algorithm_results_reuse_reason": "Published HTML/CSS hashes are unchanged; prior executed example and sample checks remain applicable."
+  "algorithm_results_reuse_reason": "Published HTML/CSS hashes are unchanged; prior executed example and sample checks remain applicable.",
+  "release_verification": {
+    "checked_at_utc": "2026-11-29T14:48:06.178867+00:00",
+    "tag": "v1.0.0",
+    "release_commit": "225b3e870f3453cefdba283a13e80a66d82944f3",
+    "website_unchanged_since_http_check": true
+  }
 }

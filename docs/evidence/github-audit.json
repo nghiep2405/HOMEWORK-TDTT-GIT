@@ -202,6 +202,16 @@
   ],
   "workflow_runs": [
     {
+      "id": 46274302494,
+      "name": "pages build and deployment",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "225b3e870f3453cefdba283a13e80a66d82944f3",
+      "created_at": "2026-11-29T14:42:25Z",
+      "updated_at": "2026-11-29T14:42:49Z",
+      "url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46274302494"
+    },
+    {
       "id": 46272108565,
       "name": "pages build and deployment",
       "status": "completed",
@@ -292,5 +302,38 @@
       ]
     }
   ],
-  "tags": []
+  "tags": [
+    {
+      "name": "v1.0.0",
+      "sha": "225b3e870f3453cefdba283a13e80a66d82944f3",
+      "object_sha": "76472eb218db2a4b121c6fc4d162262576dcca0d",
+      "source": "git ls-remote"
+    }
+  ],
+  "release_verification": {
+    "checked_at_utc": "2026-11-29T14:48:06.178867+00:00",
+    "tag": "v1.0.0",
+    "tag_object_sha": "76472eb218db2a4b121c6fc4d162262576dcca0d",
+    "release_commit": "225b3e870f3453cefdba283a13e80a66d82944f3",
+    "tag_date": "2026-11-29",
+    "tag_url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/tree/v1.0.0",
+    "site_url": "https://nghiep2405.github.io/HOMEWORK-TDTT-GIT/",
+    "remote_tag_matches": true,
+    "remote_main_matches": true,
+    "workflow_run": {
+      "id": 46274302494,
+      "name": "pages build and deployment",
+      "status": "completed",
+      "conclusion": "success",
+      "head_sha": "225b3e870f3453cefdba283a13e80a66d82944f3",
+      "html_url": "https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/actions/runs/46274302494",
+      "created_at": "2026-11-29T14:42:25Z",
+      "updated_at": "2026-11-29T14:42:49Z"
+    },
+    "previous_http_checked_source": "2f962a28cb8404f9c019d93a9bbdd00a545f1fe3",
+    "website_unchanged_since_http_check": true,
+    "remote_tag_output": "76472eb218db2a4b121c6fc4d162262576dcca0d\trefs/tags/v1.0.0\n225b3e870f3453cefdba283a13e80a66d82944f3\trefs/tags/v1.0.0^{}",
+    "snapshot_scope": "Recorded after tag push and before the P15 evidence commit."
+  },
+  "tags_checked_at_utc": "2026-11-29T14:48:06.178867+00:00"
 }
