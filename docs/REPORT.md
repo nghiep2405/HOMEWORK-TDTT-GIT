@@ -62,7 +62,7 @@ Cùng ba commit được dùng cho Task 1 và Task 2, không cộng thành sáu 
 
 ### 2.4. Python cơ bản và giải quyết conflict
 
-**Người ghi tên xác nhận phần báo cáo:** ____________________.
+**Người ghi tên xác nhận phần báo cáo:** Nguyễn Thiên Vũ.
 
 **Nhiệm vụ và kết quả:** Hoàn thiện biến, điều kiện và vòng lặp trong `python.html` qua PR #4, gồm code, output và anchor `loops`; approve PR #3. Kiểm tra tự động chạy trực tiếp ba đoạn code trong trang cho kết quả khớp: thông tin môn học, xếp loại Khá và tổng từ 1 đến 5 bằng 15.
 
@@ -186,7 +186,7 @@ Cùng ba commit được dùng cho Task 1 và Task 2, không cộng thành sáu 
 |---|---|---|---|
 | Nghiệp | 2.2 — đã điền Nguyễn An Nghiệp | Nền tảng, homepage, Task 1/3/6/7 và tổng hợp | PR #1/#2/#5/#6, transcript, deployment và bảng kiểm |
 | Trọng | 2.3 — để trống tên | Roadmap, Task 2 và conflict A | Ba commit roadmap, PR #3/#7, review PR #1, SHA nền/A |
-| Vũ | 2.4 — để trống tên | Python và giải quyết Task 4 | Ba commit Python, PR #4/#6, review PR #3, SHA B/merge và ảnh conflict |
+| Vũ | 2.4 — đã điền Nguyễn Thiên  | Python và giải quyết Task 4 | Ba commit Python, PR #4/#6, review PR #3, SHA B/merge và ảnh conflict |
 | Trực | 2.5 — để trống tên | Bài tập và tạo lỗi Task 5 | Ba commit bài tập, PR #2/#8, review PR #4, SHA lỗi và link sau revert |
 | Nhựt Anh | 2.6 — để trống tên | Tài nguyên, nhóm, revert và tích hợp | PR #5/#9/#10, SHA revert, bảng kiểm và review mới nếu đã thực hiện |
 

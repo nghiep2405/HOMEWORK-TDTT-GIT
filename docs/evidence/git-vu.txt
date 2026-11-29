@@ -1,0 +1,523 @@
+================================================================================
+MINH CHỨNG THAO TÁC GIT CÁ NHÂN (DÙNG CHUNG CHO TASK 1 & TASK 2)
+================================================================================
+- Họ và tên      : Nguyễn Thiên Vũ (Mã vai trò: V)
+- MSSV           : 25127557
+- GitHub Account : nguyenthienvu9565
+- Repository     : https://github.com/nghiep2405/HOMEWORK-TDTT-GIT
+- Feature Branch : feature/python-basics
+================================================================================
+
+--------------------------------------------------------------------------------
+PHẦN 1: CLONE REPOSITORY & CẤU HÌNH GIT IDENTITY
+(Thực hiện ngay sau khi chấp nhận lời mời collaborator)
+--------------------------------------------------------------------------------
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~
+$ cd C:/Users/Admin/Documents/HCMUS/"Tư Duy Tính Toán"
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán
+$ git clone https://github.com/nghiep2405/HOMEWORK-TDTT-GIT.git
+Cloning into 'HOMEWORK-TDTT-GIT'...
+remote: Enumerating objects: 43, done.
+remote: Counting objects: 100% (43/43), done.
+remote: Compressing objects: 100% (20/20), done.
+remote: Total 43 (delta 16), reused 42 (delta 15), pack-reused 0 (from 0)
+Receiving objects: 100% (43/43), done.
+Resolving deltas: 100% (16/16), done.
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán
+$ cd HOMEWORK-TDTT-GIT
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (main)
+$ git config user.name "nguyenthienvu9565"
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (main)
+$ git config user.email "nguyenthienvu9565@gmail.com"
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (main)
+$ git config --get user.name
+nguyenthienvu9565
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (main)
+$ git config --get user.email
+nguyenthienvu9565@gmail.com
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (main)
+$ git remote -v
+origin  https://github.com/nghiep2405/HOMEWORK-TDTT-GIT.git (fetch)
+origin  https://github.com/nghiep2405/HOMEWORK-TDTT-GIT.git (push)
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (main)
+$ git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+
+--------------------------------------------------------------------------------
+PHẦN 2: ĐỒNG BỘ NHÁNH MAIN & TẠO FEATURE BRANCH
+(Chỉ thực hiện sau khi Nghiệp đã merge PR P01 vào main)
+--------------------------------------------------------------------------------
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (main)
+$ git fetch origin
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (main)
+$ git pull --ff-only origin main
+From https://github.com/nghiep2405/HOMEWORK-TDTT-GIT
+ * branch            main       -> FETCH_HEAD
+Already up to date.
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (main)
+$ git switch -c feature/python-basics
+Switched to a new branch 'feature/python-basics'
+
+
+--------------------------------------------------------------------------------
+PHẦN 3: COMMIT 1 — THÊM MỤC BIẾN (VARIABLES) VÀO python.html
+--------------------------------------------------------------------------------
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git status
+On branch feature/python-basics
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   python.html
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git diff
+diff --git a/python.html b/python.html
+index 4f46a61..dba8c04 100644
+--- a/python.html
++++ b/python.html
+@@ -26,10 +26,22 @@
+ 
+   <main id="main-content" class="container">
+     <h1>Python cơ bản</h1>
+-    <section class="panel" aria-labelledby="page-status">
+-      <h2 id="page-status">Nội dung đang phát triển</h2>
+-      <p>Trang này sẽ giới thiệu biến, điều kiện và vòng lặp qua ví dụ kèm kết quả.</p>
+-      <p class="page-owner">Phụ trách: Nguyễn Thiên Vũ.</p>
+-    </section>
++    <p>Tổng hợp 3 khái niệm nền tảng giúp người mới bắt đầu làm quen với lập trình Python qua ví dụ ngắn và kết quả chạy thực tế.</p>
++
++    <section class="panel" aria-labelledby="variables">
++      <h2 id="variables">1. Biến và kiểu dữ liệu cơ bản</h2>
++      <p>Biến dùng để lưu trữ dữ liệu trong bộ nhớ. Trong Python, bạn không cần khai báo kiểu dữ liệu trước mà gán trực tiếp giá trị bằng dấu <code>=</code>.</p>
++      <pre><code>ten_mon = "Tư duy tính toán"
++so_tuan = 15
++diem_muc_tieu = 8.5
++
++print("Môn học:", ten_mon)
++print("Tổng số tuần:", so_tuan)
++print("Điểm mục tiêu:", diem_muc_tieu)</code></pre>
++      <p><strong>Kết quả (Output):</strong></p>
++      <pre><code>Môn học: Tư duy tính toán
++Tổng số tuần: 15
++Điểm mục tiêu: 8.5</code></pre>
++    </section>
+   </main>
+ 
+@@ -39,4 +51,4 @@
+     </div>
+   </footer>
+ </body>
+-</html>
++</html>
+\ No newline at end of file
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git add python.html
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git diff --cached
+diff --git a/python.html b/python.html
+index 4f46a61..dba8c04 100644
+--- a/python.html
++++ b/python.html
+@@ -26,10 +26,22 @@
+ 
+   <main id="main-content" class="container">
+     <h1>Python cơ bản</h1>
+-    <section class="panel" aria-labelledby="page-status">
+-      <h2 id="page-status">Nội dung đang phát triển</h2>
+-      <p>Trang này sẽ giới thiệu biến, điều kiện và vòng lặp qua ví dụ kèm kết quả.</p>
+-      <p class="page-owner">Phụ trách: Nguyễn Thiên Vũ.</p>
+-    </section>
++    <p>Tổng hợp 3 khái niệm nền tảng giúp người mới bắt đầu làm quen với lập trình Python qua ví dụ ngắn và kết quả chạy thực tế.</p>
++
++    <section class="panel" aria-labelledby="variables">
++      <h2 id="variables">1. Biến và kiểu dữ liệu cơ bản</h2>
++      <p>Biến dùng để lưu trữ dữ liệu trong bộ nhớ. Trong Python, bạn không cần khai báo kiểu dữ liệu trước mà gán trực tiếp giá trị bằng dấu <code>=</code>.</p>
++      <pre><code>ten_mon = "Tư duy tính toán"
++so_tuan = 15
++diem_muc_tieu = 8.5
++
++print("Môn học:", ten_mon)
++print("Tổng số tuần:", so_tuan)
++print("Điểm mục tiêu:", diem_muc_tieu)</code></pre>
++      <p><strong>Kết quả (Output):</strong></p>
++      <pre><code>Môn học: Tư duy tính toán
++Tổng số tuần: 15
++Điểm mục tiêu: 8.5</code></pre>
++    </section>
+   </main>
+ 
+@@ -39,4 +51,4 @@
+     </div>
+   </footer>
+ </body>
+-</html>
++</html>
+\ No newline at end of file
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git commit -m "Add variables section with example and output to python.html"
+[feature/python-basics 86d12b5] Add variables section with example and output to python.html
+ 1 file changed, 17 insertions(+), 5 deletions(-)
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git log --oneline -5
+86d12b5 (HEAD -> feature/python-basics) Add variables section with example and output to python.html
+4eba212 (origin/main, origin/HEAD, main) Merge pull request #3 from nghiep2405/feature/learning-roadmap
+8042849 Merge pull request #2 from nghiep2405/feature/practice-exercises
+6c8fa87 (origin/feature/learning-roadmap) Add navigation links and anchors to roadmap
+0286086 (origin/feature/practice-exercises) docs(evidence): Add Truc Git workflow transcript
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git show HEAD
+commit 86d12b51dee1658d924a381d1433a46ee03d7419 (HEAD -> feature/python-basics)
+Author: nguyenthienvu9565 <nguyenthienvu9565@gmail.com>
+Date:   Sat Nov 28 18:50:15 2026 +0700
+
+    Add variables section with example and output to python.html
+
+diff --git a/python.html b/python.html
+index 4f46a61..dba8c04 100644
+--- a/python.html
++++ b/python.html
+@@ -26,10 +26,22 @@
+ 
+   <main id="main-content" class="container">
+     <h1>Python cơ bản</h1>
+-    <section class="panel" aria-labelledby="page-status">
+-      <h2 id="page-status">Nội dung đang phát triển</h2>
+-      <p>Trang này sẽ giới thiệu biến, điều kiện và vòng lặp qua ví dụ kèm kết quả.</p>
+-      <p class="page-owner">Phụ trách: Nguyễn Thiên Vũ.</p>
+-    </section>
++    <p>Tổng hợp 3 khái niệm nền tảng giúp người mới bắt đầu làm quen với lập trình Python qua ví dụ ngắn và kết quả chạy thực tế.</p>
++
++    <section class="panel" aria-labelledby="variables">
++      <h2 id="variables">1. Biến và kiểu dữ liệu cơ bản</h2>
++      <p>Biến dùng để lưu trữ dữ liệu trong bộ nhớ. Trong Python, bạn không cần khai báo kiểu dữ liệu trước mà gán trực tiếp giá trị bằng dấu <code>=</code>.</p>
++      <pre><code>ten_mon = "Tư duy tính toán"
++so_tuan = 15
++diem_muc_tieu = 8.5
++
++print("Môn học:", ten_mon)
++print("Tổng số tuần:", so_tuan)
++print("Điểm mục tiêu:", diem_muc_tieu)</code></pre>
++      <p><strong>Kết quả (Output):</strong></p>
++      <pre><code>Môn học: Tư duy tính toán
++Tổng số tuần: 15
++Điểm mục tiêu: 8.5</code></pre>
++    </section>
+   </main>
+ 
+@@ -39,4 +51,4 @@
+     </div>
+   </footer>
+ </body>
+-</html>
++</html>
+\ No newline at end of file
+
+
+--------------------------------------------------------------------------------
+PHẦN 4: COMMIT 2 — THÊM MỤC ĐIỀU KIỆN (CONDITIONS) VÀO python.html
+--------------------------------------------------------------------------------
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git status
+On branch feature/python-basics
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   python.html
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git diff
+diff --git a/python.html b/python.html
+index dba8c04..12ef8f3 100644
+--- a/python.html
++++ b/python.html
+@@ -43,6 +43,21 @@ print("Điểm mục tiêu:", diem_muc_tieu)</code></pre>
+ Tổng số tuần: 15
+ Điểm mục tiêu: 8.5</code></pre>
+     </section>
++
++    <section class="panel" aria-labelledby="conditions">
++      <h2 id="conditions">2. Câu lệnh điều kiện (if / elif / else)</h2>
++      <p>Cấu trúc rẽ nhánh giúp chương trình kiểm tra biểu thức điều kiện và thực thi khối lệnh thụt lề tương ứng.</p>
++      <pre><code>diem = 7.5
++
++if diem >= 8.0:
++    print("Xếp loại: Giỏi")
++elif diem >= 6.5:
++    print("Xếp loại: Khá")
++else:
++    print("Xếp loại: Trung bình")</code></pre>
++      <p><strong>Kết quả (Output):</strong></p>
++      <pre><code>Xếp loại: Khá</code></pre>
++    </section>
+   </main>
+ 
+   <footer class="site-footer">
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git add python.html
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git diff --cached
+diff --git a/python.html b/python.html
+index dba8c04..12ef8f3 100644
+--- a/python.html
++++ b/python.html
+@@ -43,6 +43,21 @@ print("Điểm mục tiêu:", diem_muc_tieu)</code></pre>
+ Tổng số tuần: 15
+ Điểm mục tiêu: 8.5</code></pre>
+     </section>
++
++    <section class="panel" aria-labelledby="conditions">
++      <h2 id="conditions">2. Câu lệnh điều kiện (if / elif / else)</h2>
++      <p>Cấu trúc rẽ nhánh giúp chương trình kiểm tra biểu thức điều kiện và thực thi khối lệnh thụt lề tương ứng.</p>
++      <pre><code>diem = 7.5
++
++if diem >= 8.0:
++    print("Xếp loại: Giỏi")
++elif diem >= 6.5:
++    print("Xếp loại: Khá")
++else:
++    print("Xếp loại: Trung bình")</code></pre>
++      <p><strong>Kết quả (Output):</strong></p>
++      <pre><code>Xếp loại: Khá</code></pre>
++    </section>
+   </main>
+ 
+   <footer class="site-footer">
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git commit -m "Add conditional statements section to python.html"
+[feature/python-basics 1dc6479] Add conditional statements section to python.html
+ 1 file changed, 15 insertions(+)
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git log --oneline -5
+1dc6479 (HEAD -> feature/python-basics) Add conditional statements section to python.html
+86d12b5 Add variables section with example and output to python.html
+4eba212 (origin/main, origin/HEAD, main) Merge pull request #3 from nghiep2405/feature/learning-roadmap
+8042849 Merge pull request #2 from nghiep2405/feature/practice-exercises
+6c8fa87 (origin/feature/learning-roadmap) Add navigation links and anchors to roadmap
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git show HEAD
+commit 1dc6479843484f1bb600ef8cc210fe83f0f7080c (HEAD -> feature/python-basics)
+Author: nguyenthienvu9565 <nguyenthienvu9565@gmail.com>
+Date:   Sat Nov 28 19:00:21 2026 +0700
+
+    Add conditional statements section to python.html
+
+diff --git a/python.html b/python.html
+index dba8c04..12ef8f3 100644
+--- a/python.html
++++ b/python.html
+@@ -43,6 +43,21 @@ print("Điểm mục tiêu:", diem_muc_tieu)</code></pre>
+ Tổng số tuần: 15
+ Điểm mục tiêu: 8.5</code></pre>
+     </section>
++
++    <section class="panel" aria-labelledby="conditions">
++      <h2 id="conditions">2. Câu lệnh điều kiện (if / elif / else)</h2>
++      <p>Cấu trúc rẽ nhánh giúp chương trình kiểm tra biểu thức điều kiện và thực thi khối lệnh thụt lề tương ứng.</p>
++      <pre><code>diem = 7.5
++
++if diem >= 8.0:
++    print("Xếp loại: Giỏi")
++elif diem >= 6.5:
++    print("Xếp loại: Khá")
++else:
++    print("Xếp loại: Trung bình")</code></pre>
++      <p><strong>Kết quả (Output):</strong></p>
++      <pre><code>Xếp loại: Khá</code></pre>
++    </section>
+   </main>
+ 
+   <footer class="site-footer">
+
+
+--------------------------------------------------------------------------------
+PHẦN 5: COMMIT 3 — THÊM MỤC VÒNG LẶP (LOOPS + id="loops") VÀO python.html
+--------------------------------------------------------------------------------
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git status
+On branch feature/python-basics
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   python.html
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git diff
+diff --git a/python.html b/python.html
+index 12ef8f3..16d53df 100644
+--- a/python.html
++++ b/python.html
+@@ -58,6 +58,23 @@ else:
+       <p><strong>Kết quả (Output):</strong></p>
+       <pre><code>Xếp loại: Khá</code></pre>
+     </section>
++
++    <section class="panel" aria-labelledby="loops">
++      <h2 id="loops">3. Vòng lặp (for / while)</h2>
++      <p>Vòng lặp giúp lặp lại một khối lệnh nhiều lần tự động, thường dùng để duyệt dãy số bằng hàm <code>range()</code> hoặc tính toán tích lũy.</p>
++      <pre><code>tong = 0
++for i in range(1, 6):
++    tong += i
++
++print("Tổng các số từ 1 đến 5 là:", tong)</code></pre>
++      <p><strong>Kết quả (Output):</strong></p>
++      <pre><code>Tổng các số từ 1 đến 5 là: 15</code></pre>
++    </section>
++
++    <section class="panel" aria-labelledby="next-step">
++      <h2 id="next-step">Bước tiếp theo</h2>
++      <p>Sau khi nắm vững biến, điều kiện và vòng lặp, chuyển sang mục <a href="practice.html">Thực hành</a> để luyện tập với 3 bài toán cơ bản.</p>
++    </section>
+   </main>
+ 
+   <footer class="site-footer">
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git add python.html
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git diff --cached
+diff --git a/python.html b/python.html
+index 12ef8f3..16d53df 100644
+--- a/python.html
++++ b/python.html
+@@ -58,6 +58,23 @@ else:
+       <p><strong>Kết quả (Output):</strong></p>
+       <pre><code>Xếp loại: Khá</code></pre>
+     </section>
++
++    <section class="panel" aria-labelledby="loops">
++      <h2 id="loops">3. Vòng lặp (for / while)</h2>
++      <p>Vòng lặp giúp lặp lại một khối lệnh nhiều lần tự động, thường dùng để duyệt dãy số bằng hàm <code>range()</code> hoặc tính toán tích lũy.</p>
++      <pre><code>tong = 0
++for i in range(1, 6):
++    tong += i
++
++print("Tổng các số từ 1 đến 5 là:", tong)</code></pre>
++      <p><strong>Kết quả (Output):</strong></p>
++      <pre><code>Tổng các số từ 1 đến 5 là: 15</code></pre>
++    </section>
++
++    <section class="panel" aria-labelledby="next-step">
++      <h2 id="next-step">Bước tiếp theo</h2>
++      <p>Sau khi nắm vững biến, điều kiện và vòng lặp, chuyển sang mục <a href="practice.html">Thực hành</a> để luyện tập với 3 bài toán cơ bản.</p>
++    </section>
+   </main>
+ 
+   <footer class="site-footer">
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git commit -m "Add loops section with anchor id and practice link to python.html"
+[feature/python-basics 5415d4a] Add loops section with anchor id and practice link to python.html
+ 1 file changed, 17 insertions(+)
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git log --oneline -5
+5415d4a (HEAD -> feature/python-basics) Add loops section with anchor id and practice link to python.html
+1dc6479 Add conditional statements section to python.html
+86d12b5 Add variables section with example and output to python.html
+4eba212 (origin/main, origin/HEAD, main) Merge pull request #3 from nghiep2405/feature/learning-roadmap
+8042849 Merge pull request #2 from nghiep2405/feature/practice-exercises
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git show HEAD
+commit 5415d4aa63744f53afb35c4d557fba546440b52d (HEAD -> feature/python-basics)
+Author: nguyenthienvu9565 <nguyenthienvu9565@gmail.com>
+Date:   Sat Nov 28 19:05:39 2026 +0700
+
+    Add loops section with anchor id and practice link to python.html
+
+diff --git a/python.html b/python.html
+index 12ef8f3..16d53df 100644
+--- a/python.html
++++ b/python.html
+@@ -58,6 +58,23 @@ else:
+       <p><strong>Kết quả (Output):</strong></p>
+       <pre><code>Xếp loại: Khá</code></pre>
+     </section>
++
++    <section class="panel" aria-labelledby="loops">
++      <h2 id="loops">3. Vòng lặp (for / while)</h2>
++      <p>Vòng lặp giúp lặp lại một khối lệnh nhiều lần tự động, thường dùng để duyệt dãy số bằng hàm <code>range()</code> hoặc tính toán tích lũy.</p>
++      <pre><code>tong = 0
++for i in range(1, 6):
++    tong += i
++
++print("Tổng các số từ 1 đến 5 là:", tong)</code></pre>
++      <p><strong>Kết quả (Output):</strong></p>
++      <pre><code>Tổng các số từ 1 đến 5 là: 15</code></pre>
++    </section>
++
++    <section class="panel" aria-labelledby="next-step">
++      <h2 id="next-step">Bước tiếp theo</h2>
++      <p>Sau khi nắm vững biến, điều kiện và vòng lặp, chuyển sang mục <a href="practice.html">Thực hành</a> để luyện tập với 3 bài toán cơ bản.</p>
++    </section>
+   </main>
+ 
+   <footer class="site-footer">
+
+
+--------------------------------------------------------------------------------
+PHẦN 6: PUSH NHÁNH LÊN GITHUB & TỔNG HỢP MINH CHỨNG
+--------------------------------------------------------------------------------
+
+Admin@DESKTOP-NAI3KMN UCRT64 ~/Documents/HCMUS/Tư Duy Tính Toán/HOMEWORK-TDTT-GIT (feature/python-basics)
+$ git push -u origin feature/python-basics
+Enumerating objects: 11, done.
+Counting objects: 100% (11/11), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (9/9), done.
+Writing objects: 100% (9/9), 2.20 KiB | 564.00 KiB/s, done.
+Total 9 (delta 5), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (5/5), completed with 1 local object.
+remote:
+remote: Create a pull request for 'feature/python-basics' on GitHub by visiting:
+remote:      https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/new/feature/python-basics
+remote:
+To https://github.com/nghiep2405/HOMEWORK-TDTT-GIT.git
+ * [new branch]      feature/python-basics -> feature/python-basics
+branch 'feature/python-basics' set up to track 'origin/feature/python-basics'.
+
+--- TỔNG HỢP 3 COMMIT CHO BÁO CÁO (DOCS/REPORT.MD) ---
+- Commit 1 SHA & URL : 86d12b51dee1658d924a381d1433a46ee03d7419
+  URL: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/86d12b51dee1658d924a381d1433a46ee03d7419
+- Commit 2 SHA & URL : 1dc6479843484f1bb600ef8cc210fe83f0f7080c
+  URL: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/1dc6479843484f1bb600ef8cc210fe83f0f7080c
+- Commit 3 SHA & URL : 5415d4aa63744f53afb35c4d557fba546440b52d
+  URL: https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/commit/5415d4aa63744f53afb35c4d557fba546440b52d
+- Pull Request       : https://github.com/nghiep2405/HOMEWORK-TDTT-GIT/pull/4
